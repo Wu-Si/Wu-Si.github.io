@@ -10,6 +10,7 @@ redirect_from:
 ## Journal Reviewer
 1. Energy and Buildings
 2. Building Simulation
+3. Engineering Applications of Artificial Intelligence
 
 ## Teaching Assistant 
 1. Civil and Environmental Engineering Final Year Project/Thesis (HKUST, 2025/26)

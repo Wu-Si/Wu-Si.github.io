@@ -16,7 +16,7 @@ author_profile: true
 {% endfor %} -->
 
 ## Journal Papers
-First-Author
+First Author
 1. **Wu, S.**, Wang, Z.\* (2026). Predictive maintenance of large-scale building cooling plants under operational constraints: A review. *Energy Conversion and Management*, 366, 121874.
 [https://doi.org/10.1016/j.enconman.2026.121874](https://doi.org/10.1016/j.enconman.2026.121874)
 2. **Wu, S.**, Yang, P., Li, D., Chen, G., & Wang, Z.\* (2025). Towards predictive maintenance: A performance evaluation framework for cooling towers in HVAC systems. *Building and Environment*, 284, 113443.
